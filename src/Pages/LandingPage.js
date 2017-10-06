@@ -1,10 +1,14 @@
 import React, { Component } from "react";
-import Header from './../Components/Header';
+import Header from "./../Components/Header";
+import SmallCardPost from "./../Components/SmallCardPost";
 
 class LandingPage extends Component {
   render() {
     return (
-      <Header />
+      <div>
+        <Header />
+        <SmallCardPost />
+      </div>
     );
   }
 }

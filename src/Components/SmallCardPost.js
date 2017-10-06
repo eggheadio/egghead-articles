@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { css, cssFor } from "glamor";
+import { css } from "glamor";
 
 class SmallCardPost extends Component {
   render() {

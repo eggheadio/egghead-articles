@@ -47,7 +47,7 @@ class Header extends Component {
         <p
           className={css({
             fontFamily: "SF UI Display",
-            fontSize: "44px",
+            fontSize: "3em",
             fontWeight: "500",
             lineHeight: "53px",
             marginTop: "54px"
@@ -61,7 +61,7 @@ class Header extends Component {
             opacity: "0.6",
             color: "#FFFFFF",
             fontFamily: "SF UI Display",
-            fontSize: "24px",
+            fontSize: "1.5em",
             lineHeight: "32px",
             marginTop: "20px"
           })}

@@ -8,7 +8,8 @@ class SmallCardPost extends Component {
         className={css({
           display: "flex",
           flexDirection: "column",
-          padding: "10px"
+          padding: "10px",
+          width: "370px"
         })}
       >
         <div
@@ -20,9 +21,34 @@ class SmallCardPost extends Component {
           })}
         />
 
-        <p>REACT</p>
-        <p>Influencing The Influencer</p>
-        <p>Space The Final Frontier</p>
+        <p
+          className={css({
+            marginTop: "24px",
+            fontWeight: "bold",
+            letterSpacing: "3px",
+            lineHeight: "24px",
+            opacity: "0.5"
+          })}
+        >
+          REACT
+        </p>
+        <p
+          className={css({
+            fontSize: "2em"
+          })}
+        >
+          Influencing The Influencer
+        </p>
+        <p
+          className={css({
+            height: "58px",
+            marginTop: "7px",
+            fontWeight: "thin",
+            opacity: "0.5"
+          })}
+        >
+          Space The Final Frontier
+        </p>
 
         <div
           className={css({

@@ -34,7 +34,7 @@ class SmallCardPost extends Component {
         </p>
         <p
           className={css({
-            fontSize: "2em"
+            fontSize: "1.5em"
           })}
         >
           Influencing The Influencer
@@ -70,7 +70,8 @@ class SmallCardPost extends Component {
           <div
             className={css({
               display: "flex",
-              flexDirection: "column"
+              flexDirection: "column",
+              alignSelf: "center"
             })}
           >
             <p>Walter Parker</p>

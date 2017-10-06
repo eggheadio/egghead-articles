@@ -1,12 +1,18 @@
 import React, { Component } from "react";
 import { css } from "glamor";
 import Header from "./../Components/Header";
+import Paginator from "./../Components/Paginator";
 import SmallCardPost from "./../Components/SmallCardPost";
+import LargeCardPost from "./../Components/LargeCardPost";
 
 class LandingPage extends Component {
   render() {
     return (
-      <div>
+      <div
+        className={css({
+          marginBottom: "64px"
+        })}
+      >
         <Header />
         <nav
           className={css({
@@ -22,16 +28,31 @@ class LandingPage extends Component {
             display: "flex",
             marginTop: "60px",
             justifyContent: "center",
-            paddingRight: "180px",
-            paddingLeft: "180px",
+            paddingRight: "20px",
+            paddingLeft: "20px",
             flexWrap: "wrap"
           })}
         >
           <SmallCardPost />
           <SmallCardPost />
           <SmallCardPost />
+          <LargeCardPost />
           <SmallCardPost />
           <SmallCardPost />
+          <SmallCardPost />
+          <SmallCardPost />
+          <SmallCardPost />
+          <SmallCardPost />
+        </section>
+
+        <section
+          className={css({
+            marginTop: "110px",
+            display: "flex",
+            justifyContent: "center"
+          })}
+        >
+          <Paginator />
         </section>
       </div>
     );

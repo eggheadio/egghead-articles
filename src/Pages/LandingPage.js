@@ -4,6 +4,7 @@ import Header from "./../Components/Header";
 import Paginator from "./../Components/Paginator";
 import SmallCardPost from "./../Components/SmallCardPost";
 import LargeCardPost from "./../Components/LargeCardPost";
+import TopicsTabs from "./../Components/TopicsTabs";
 
 class LandingPage extends Component {
   render() {
@@ -21,7 +22,7 @@ class LandingPage extends Component {
             justifyContent: "space-around"
           })}
         >
-          All
+          <TopicsTabs />
         </nav>
         <section
           className={css({
@@ -30,7 +31,8 @@ class LandingPage extends Component {
             justifyContent: "center",
             paddingRight: "20px",
             paddingLeft: "20px",
-            flexWrap: "wrap"
+            flexWrap: "wrap",
+            alignContent: "stretch"
           })}
         >
           <SmallCardPost />

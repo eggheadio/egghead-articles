@@ -5,8 +5,8 @@ import glamorous from "glamorous";
 const PaginatorLink = glamorous.a({
   textDecoration: "none",
   textDecorationColor: "black",
-  marginRight: "20px",
-  marginLeft: "20px",
+  marginRight: "10px",
+  marginLeft: "10px",
   padding: "5px 10px 5px 10px",
   height: "32px",
   width: "32px"
@@ -36,7 +36,9 @@ class Paginator extends Component {
           {" "}
           ~~~{" "}
         </button>
-        <PaginatorLink href="#" className={activeStyle}>1</PaginatorLink>
+        <PaginatorLink href="#" className={activeStyle}>
+          1
+        </PaginatorLink>
         <PaginatorLink href="#">2</PaginatorLink>
         <PaginatorLink href="#">3</PaginatorLink>
         . . .

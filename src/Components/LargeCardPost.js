@@ -8,7 +8,7 @@ class LargeCardPost extends Component {
         className={css({
           display: "flex",
           flexDirection: "row",
-          padding: "10px",
+          margin: "10px",
           // ":hover": {
           //   backgroundColor: "white",
           //   boxShadow: "0px 0px 20px skyblue",
@@ -21,10 +21,11 @@ class LargeCardPost extends Component {
       >
         <div
           className={css({
-            width: "770px",
+            width: "760px",
             height: "500px",
             opacity: "0.1",
-            backgroundColor: "black"
+            backgroundColor: "black",
+            marginLeft: "10px"
           })}
         />
 

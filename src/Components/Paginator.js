@@ -9,7 +9,16 @@ const PaginatorLink = glamorous.a({
   marginLeft: "10px",
   padding: "5px 10px 5px 10px",
   height: "32px",
-  width: "32px"
+  width: "32px",
+  ":link": {
+    color: "black"
+  },
+  ":visited": {
+    color: "black"
+  },
+  ":hover":{
+    border: "1px solid lightgray"
+  }
 });
 
 const PaginatorUL = glamorous.div({
@@ -17,7 +26,7 @@ const PaginatorUL = glamorous.div({
 });
 
 const activeStyle = css({
-  border: "1px solid black"
+  border: "1px solid black !important"
 });
 
 class Paginator extends Component {
